@@ -1,6 +1,3 @@
-
-
-<img src='https://github.com/vidyasagar1793/image-for-profile/blob/main/_Purple%20Futuristic%20Technology%20Linkedin%20Banner.jpg' width="100%" />
 <h1 align="center">Hi 👋, I'm Vidya sagar</h1>
 <h3 align="center">Python & AI Systems Developer · RAG · Agentic AI · MCP</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=vidyasagar1793&label=Profile%20views&color=0e75b6&style=flat" alt="vidyasagar1793" /> </p>
@@ -12,10 +9,7 @@
 - 🌱 I’m currently learning **LLM routing, planning & evaluation, and multi-agent systems**
 - 💬 Ask me about **Python, FastAPI, RAG, Model Context Protocol, and AI agents**
   
-- 👨‍💻 All of my projects are available at **https://vidyasagar17-9829fd.netlify.app/**
 - 📝 I regularly write articles on **MEDIUM**<a href="https://medium.com/@vidyasagar994356" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/medium.svg" alt="https://medium.com/@vidyasagar994356" height="30" width="40" /></a>
-
-- 📄 Know about my experiences <a href ="https://drive.google.com/file/d/1UxkalNBqO8eXo0Xb5R43m_pQ-jXKj13A/view?usp=sharing" target="blank"> <img align="center" src="https://github.com/vidyasagar1793/image-for-profile/blob/main/resume-png.png"  height="30" width="70"> </a>
 
 <div> <a href="https://www.linkedin.com/in/vidya-sagar" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40" target="_blank"></a>
 <a href="https://github.com/vidyasagar1793" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="40" target="_blank"></a>
@@ -25,8 +19,7 @@
 
 <a href="https://www.hackerrank.com/Vidya Sagar" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/hackerrank.svg" alt="Vidya Sagar" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/vidyasagar1709" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/leet-code.svg" alt="vidyasagar1709" height="30" width="40" /></a>
-<a href="https://kaggle.com/vidyasagar17" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/kaggle.svg" alt="vidyasagar17" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/sece_mad060" target="blank"><img align="center" src="https://raw.githubusercontent.com/teamedwardforever/Readme-Generator/71f25dd8b98329b168142a6b782a107b75eab178/svg/Social/codechef.svg" alt="sece_mad060" height="30" width="40" /></a></p>
+
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
